@@ -1,0 +1,21 @@
+# IntelliJ
+.idea/
+**/.idea/
+
+# Backend
+employee_erp/target/
+
+# Frontend
+my_emp_erp/node_modules/
+my_emp_erp/dist/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
